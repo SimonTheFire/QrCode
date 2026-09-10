@@ -4,9 +4,6 @@ import os
 from pathlib import Path
 home = str(Path.home())
 myPath = os.path.join(home,"desktop")
-print()
-print(myPath)
-print()
 
 loop = True
 while loop:
