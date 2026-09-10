@@ -14,7 +14,7 @@ while loop:
     qrcode = segno.make(contents, error='h')
     bg_file = urlopen(url)
     qrcode.to_artistic(background=bg_file, target= (myPath) + "/" + name + '.gif', scale=8)
-    print("done")
+    print("\n your QR CODE should now be found on your desktop \n")
     tof = input("do you want to create another qr code? \n type 2 to stop the program \n")
     if tof == "2":
         loop = False
