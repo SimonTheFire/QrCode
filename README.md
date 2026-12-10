@@ -1,13 +1,20 @@
 # QrCode
-QrCode creator made in python
-[INSTRUCTIONS]
+This was a simple project when i firsted started to get back into python.
+<br/>
+It's a very niche program that takes nearly any link that ends in .GIF and makes a qrcode out of it.
+## prerequisites
+Python version 3.14 or newer
 
-1. make sure you have python installed before starting the script
-2. type in the contents of what you want the qr code to (text, a link, etc)
-3. name your qr code
-4. find a gif you want the QR CODE to have
-5. right click and open image in new tab
-6. copy the url of the gif
-7. paste the url into the python script and wait for the gif to be made
+Have segno python library installed 
+```python
+pip install segno
+```
+## How to use 
+<br>
+Run the script and type/paste in what data you want.
+<br/>
+Give the file a name.
+<br/>
+Paste in the url of the gif you want used for the QRcode
 
-if everything went as it should, you should see the qr code on your desktop
+You should now see the final resualts on your desktop
